@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# Docker
+.dockerignore
+
+# Kubernetes sensitive (we'll use Secrets manifests, not raw values)
+*.key
+*.crt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
