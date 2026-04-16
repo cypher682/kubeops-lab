@@ -63,6 +63,7 @@ def main():
     log.info("Worker ready. Listening for jobs...")
     while True:
         try:
+            open("/tmp/alive", "w").close()
             job = r.blpop("jobs", timeout=5)
             if job:
                 _, job_id = job
